@@ -1,0 +1,17 @@
+<div class="footer-links" style="display:flex;gap:1.5em;flex-wrap:wrap;">
+{{ with .Site.Menus.social }}
+<nav class="social">
+{{ range . }}
+<a href="{{ .URL }}" target="_blank" rel="noopener">{{ .Name }}</a>
+{{ end }}
+</nav>
+{{ end }}
+{{ with .Site.Menus.others }}
+<nav class="others">
+{{ range . }}
+<a href="{{ .URL }}" target="_blank" rel="noopener">{{ .Name }}</a>
+{{ end }}
+</nav>
+{{ end }}
+</div>
+{{ if not (.Param "hideMadeWithLine") }}Made with <a href="https://github.com/janraasch/hugo-bearblog/">Hugo ʕ•ᴥ•ʔ Bear</a>{{ end }}

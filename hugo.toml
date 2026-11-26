@@ -43,6 +43,11 @@ enableRobotsTXT = true
     url = "https://www.linkedin.com/in/lee-ryan-soliman-783581244/"
     weight = 30
 
+  [[menus.others]]
+    name = "my old wordpress site"
+    url = "https://writingsonthesky.wordpress.com"
+    weight = 10
+
   [[menus.main]]
     name = "Blogs"
     pageRef = "/posts"
